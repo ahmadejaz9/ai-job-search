@@ -1,0 +1,123 @@
+# Platform Configuration
+# Enable or disable job platforms for the standalone search system.
+# The Claude Code /scrape command uses its own portal CLI system in .agents/skills/
+# and is not affected by this file.
+#
+# To see current status of all platforms run:
+#   python -m job_search platforms
+
+platforms:
+
+  # ============================================================
+  # FREE — No credentials needed, enabled by default
+  # ============================================================
+
+  remotive:
+    enabled: true
+    description: "Remotive — remote jobs API, free, no key"
+    type: api
+    rate_limit_per_minute: 10
+
+  remoteok:
+    enabled: true
+    description: "RemoteOK — remote jobs API, free, no key"
+    type: api
+    rate_limit_per_minute: 5
+
+  jobicy:
+    enabled: true
+    description: "Jobicy — remote jobs API, free, no key"
+    type: api
+    rate_limit_per_minute: 10
+
+  themuse:
+    enabled: true
+    description: "The Muse — tech & culture jobs, free, no key"
+    type: api
+    rate_limit_per_minute: 10
+
+  # ============================================================
+  # FREE KEY REQUIRED
+  # ============================================================
+
+  adzuna:
+    enabled: false
+    description: "Adzuna — general job board, 250 free searches/month"
+    type: api
+    rate_limit_per_minute: 10
+    # 1. Register at https://developer.adzuna.com/signup
+    # 2. Add to .env:
+    #    ADZUNA_APP_ID=your_id
+    #    ADZUNA_APP_KEY=your_key
+    #    ADZUNA_COUNTRY=gb   # gb, us, de, fr, au, ca, nl, in, br, nz, za, sg
+    country: gb
+
+  google_jobs:
+    enabled: false
+    description: "Google Jobs via SerpAPI — aggregates LinkedIn, Indeed, Glassdoor and more"
+    type: api
+    rate_limit_per_minute: 10
+    # 1. Register at https://serpapi.com/users/sign_up (100 free searches/month)
+    # 2. Add to .env:  SERPAPI_KEY=your_key
+    country: gb
+    language: en
+
+  reed:
+    enabled: false
+    description: "Reed.co.uk — UK's largest job board, free key"
+    type: api
+    rate_limit_per_minute: 10
+    # 1. Register at https://www.reed.co.uk/developers/jobseeker
+    # 2. Add to .env:  REED_API_KEY=your_key
+
+  # ============================================================
+  # COMPANY-SPECIFIC ATS (no key — add company slugs to activate)
+  # ============================================================
+
+  greenhouse:
+    enabled: false
+    description: "Greenhouse ATS — search specific companies' job boards directly"
+    type: ats_api
+    rate_limit_per_minute: 20
+    # Add company slugs (lowercase name from their Greenhouse URL) e.g:
+    # company_slugs:
+    #   - stripe
+    #   - shopify
+    #   - monzo
+    #   - deliveroo
+    company_slugs: []
+
+  lever:
+    enabled: false
+    description: "Lever ATS — search specific companies' job boards directly"
+    type: ats_api
+    rate_limit_per_minute: 20
+    # Add company slugs e.g:
+    # company_slugs:
+    #   - netflix
+    #   - figma
+    #   - notion
+    #   - linear
+    company_slugs: []
+
+  # ============================================================
+  # UNRELIABLE / USE WITH CAUTION
+  # ============================================================
+
+  indeed_rss:
+    enabled: false
+    description: "Indeed RSS — rate-limited, blocks bots aggressively"
+    type: rss
+    rate_limit_per_minute: 3
+
+  wellfound:
+    enabled: false
+    description: "Wellfound (AngelList) — limited results without login"
+    type: scrape
+    rate_limit_per_minute: 3
+
+  # ============================================================
+  # NOT SUPPORTED STANDALONE
+  # LinkedIn  — requires login. Use Claude /scrape with community linkedin-search portal.
+  # Glassdoor — requires login.
+  # ============================================================

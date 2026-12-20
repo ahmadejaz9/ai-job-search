@@ -1,0 +1,57 @@
+{
+  "_comment": "Fill in your details. This file is read by the standalone job search system.",
+  "_version": "1.0.0",
+  "personal": {
+    "name": "shehroz amir",
+    "email": "shehrozamir9@gmail.com",
+    "phone": "+923321146830",
+    "location": {
+      "city": "Lahore",
+      "country": "Pakistan",
+      "timezone": ""
+    },
+    "linkedin_url": "https://www.linkedin.com/in/shehroz-amir-a64b78222/",
+    "github_url": "",
+    "portfolio_url": ""
+  },
+  "professional_summary": "I am full stack developer having more 2.5 years of experience",
+  "work_experience": [],
+  "education": [],
+  "skills": {
+    "primary": [
+      "React",
+      "Svelte",
+      "Node.js",
+      "PostgreSQL",
+      "AWS",
+      "Jenkins",
+      "Playwright",
+      "Express.js"
+    ],
+    "secondary": [
+      "JavaScript",
+      "TypeScript",
+      "HTML",
+      "CSS",
+      "REST",
+      "Docker"
+    ],
+    "tools": [],
+    "domain": []
+  },
+  "certifications": [],
+  "projects": [],
+  "languages": [
+    {
+      "language": "English",
+      "level": "Native"
+    }
+  ],
+  "years_of_experience": 3,
+  "cv_file": "C:\\Users\\786\\Downloads\\Shehroz-Amir.pdf",
+  "work_authorization": {
+    "countries": [],
+    "requires_sponsorship": false,
+    "notes": ""
+  }
+}

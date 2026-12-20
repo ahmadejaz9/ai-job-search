@@ -1,0 +1,71 @@
+# Job Search Preferences
+# Edit this file to configure what jobs the standalone system searches for.
+
+# --- Target Roles ---
+target_roles:
+  - "Full Stack Developer"
+  - "Software Engineer"
+  - "React Developer"
+  - "Node.js Developer"
+  - "JavaScript Developer"
+  - "Frontend Developer"
+
+# --- Keywords ---
+keywords:
+  required: []
+  preferred: []
+  excluded: []
+
+# --- Location Preferences ---
+locations:
+  countries:
+    - "Pakistan"
+    - "Germany"
+    - "Saudi Arabia"
+    - "United Kingdom"
+    - "United States"
+
+  cities: []
+
+  remote: true      # Include remote jobs
+  hybrid: true      # Include hybrid jobs
+  on_site: false    # Include on-site only jobs
+
+# --- Experience ---
+experience:
+  min_years: 0
+  max_years: 20
+  seniority_levels:
+    - "Junior"
+    - "Mid"
+    - "Senior"
+
+# --- Employment Type ---
+employment_types:
+  - "full_time"
+  - "contract"
+
+# --- Salary ---
+salary:
+  min_annual: 0
+  currency: "USD"
+  include_unspecified: true
+
+# --- Matching ---
+matching:
+  min_score: 30           # Minimum match % to save (0-100)
+  weights:
+    technical_skills: 0.30
+    experience: 0.25
+    seniority: 0.15
+    location: 0.10
+    employment_type: 0.10
+    salary: 0.10
+
+# --- Date Filter ---
+date_posted_days: 14
+
+# --- Deduplication ---
+dedup:
+  reuse_seen_jobs: true
+  recheck_days: 7
